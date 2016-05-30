@@ -15,7 +15,7 @@ The main components of the framework are the following:
    - [Environment](Environment)
 
 
-![Collaboration Diagram](wiki/Composition.png "Collaboration Diagram")
+![Collaboration Diagram](Composition.png "Collaboration Diagram")
 
 The Core is responsible for managing the communications between
 the other components. Each of the other components can be extended or
