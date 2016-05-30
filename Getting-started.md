@@ -31,11 +31,11 @@ To build the project run the following commands:
 The pre-build phase runs a script that generates the makefiles for the actual build. This needs to be run each time a class (or interface) is created, moved or renamed, but it is **not** required when a class (or interface) is updated.
 
 ## Running
+
 To run the framework you can just type:
 
 
 ```./foresee```
-
 
 You can have an overview of the allowed arguments by typing:
 
