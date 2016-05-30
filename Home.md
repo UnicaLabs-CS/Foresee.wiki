@@ -18,7 +18,8 @@ The main components of the framework are the following:
    - [DatasetLoader](DatasetLoader)
    - [Environment](Environment)
 
-![Collaboration Diagram](Composition.png "Collaboration Diagram")
+
+![wiki.Collaboration Diagram](Composition.png "Collaboration Diagram")
 
 The Core is responsible for managing the communications between
 the other components. Each of the other components can be extended or
