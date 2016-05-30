@@ -15,3 +15,22 @@ Groups: Architectures, Algorithms, and Performance
 Evaluation](http://people.unica.it/ludovicoboratto/files/2014/12/jiis_1.3.pdf)
  - [Using Collaborative Filtering to Overcome the Curse of Dimensionality
 when Clustering Users in a Group Recommender System](http://people.unica.it/ludovicoboratto/files/2014/12/iceis2014_camera_ready.pdf)
+
+## Building
+The project can be built with ease on any *nix system and on the [Windows Linux Subsystem](https://blogs.msdn.microsoft.com/wsl/2016/04/22/windows-subsystem-for-linux-overview/).
+
+To build the project run the following commands:
+
+*Please, before building have a look at the requirements in the [Readme file](https://github.com/UnicaLabs-CS/Foresee)*
+
+```./configure.sh # pre-build phase```
+
+```make all # build phase```
+
+The pre-build phase runs a script that generates the makefiles for the actual build. This needs to be run each time a class (or interface) is created, moved or renamed, but it is **not** required when a class (or interface) is updated.
+
+## Running
+
+## Tests
+
+## Next steps
