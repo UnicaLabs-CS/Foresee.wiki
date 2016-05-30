@@ -41,8 +41,23 @@ You can have an overview of the allowed arguments by typing:
 
 ```./foresee -h```
 
+You can also run the framework from the jar bundles.
+
+On *nix:
+
+```./foresee.sh```
+
+On Windows:
+
+```foresee.bat```
+
 
 ## Tests
 
+You can run tests and simulations from the test.sh script on *nix systems. Refer to the [Tests](Tests) documentation for more information.
+
 ## Next steps
- [Build system](Build-system)
+ - [Build system](Build-system)
+ - [How does the framework work](Framework-overview)
+ - [FAQ](FAQ)
+ 
