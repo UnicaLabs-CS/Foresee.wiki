@@ -56,7 +56,7 @@ replaced with a different module.
 The modules development has been postponed because other features had an higher priority. To understand the design of the modules visit the [Modules](Modules) page.
 
 ## Where to go from there
-If you are new to the framework visit the [getting started](Getting_started)
+If you are new to the framework visit the [getting started](Getting-started)
 page to understand the basics and try to use the framework.
 
 If you want to extend the framework adding your own modules, have a look at the 
@@ -64,7 +64,7 @@ If you want to extend the framework adding your own modules, have a look at the
 the topic.
 
 If you want to contribute to the project, read the 
-[how to contribute](How_to_contribute) page.
+[how to contribute](How-to-contribute) page.
 
 ## Documentation
 You can find the full documentation at the following address: [http://unicalabs-cs.github.io/Foresee/](http://unicalabs-cs.github.io/Foresee/)
