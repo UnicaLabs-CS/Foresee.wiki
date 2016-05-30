@@ -14,7 +14,7 @@ You can run it by running the following command:
 
 ```./test.sh sim Predictions```
 
-You can understand more about tests and simulations in the [Test] page.
+You can understand more about tests and simulations in the [Test](Test) page.
 
 ##Composition
 The main components of the framework are the following:
