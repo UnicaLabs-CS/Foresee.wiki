@@ -1,5 +1,6 @@
 List of legacy commands for ART
 ===================================
+You can find listed here the ART commands. ART is the name of the legacy framework in C++, the spiritual predecessor of Foresee. Its commands are here purposed for backwards compatibility. Currently Foresee is able to detect the commands but there's no implementation to execute them. If you're interested on completing it, your help is welcome.
 
 ##Addpersonaldata
 Usage: ```addpersonaldata \[w1 \[w2 \[w3 \[w4\]\]\]\]```
