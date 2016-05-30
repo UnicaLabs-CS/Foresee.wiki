@@ -8,8 +8,6 @@ The project aims at reusability and extensibility of the code,
 allowing third parties to add new functionalities, yet offering
 a selected set of builting functionalities of wide use.
 
-[TOC]
-
 ##Composition
 The main components of the framework are the following:
 
