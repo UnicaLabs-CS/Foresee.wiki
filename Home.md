@@ -34,6 +34,9 @@ The simulation with the 1M dataset requires a very high amount of memory to be r
 ### Command line interface
 The command line does actually work, but most of the commands are still missing or present just as placeholders. That's because the development focused more on having a working simulation before completing the other components of the framework. A small amount of work is required to connect the commands with the already implemented functions and to add the required objects to the environment.
 
+### Other issues
+For a complete list of the known issues visit the [issues](https://github.com/UnicaLabs-CS/Foresee/issues) page of the project.
+
 ## Composition
 The main components of the framework are the following:
 
