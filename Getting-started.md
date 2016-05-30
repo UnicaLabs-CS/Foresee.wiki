@@ -6,7 +6,7 @@ The following topics are assumed familiar to the developer willing to contribute
  - Statistical validation, RMSE and cross-validation
  - How machine learning and clustering work, and the K-means algorithm in particular
 
-in addition to the previous, the knowledge of the following papers is required as the framework is based on the contained research work:
+In addition to the previous, the knowledge of the following papers is required as the framework is based on the contained research work:
  - [Groups Identification and Individual Recommendations in
 Group Recommendation Algorithms](http://ceur-ws.org/Vol-676/paper4.pdf)
  - [The Rating Prediction Task in a Group
