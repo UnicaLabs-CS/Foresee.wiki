@@ -33,3 +33,6 @@ the topic.
 
 If you want to contribute to the project, read the 
 [how to contribute](How_to_contribute) page.
+
+## Documentation
+You can find the documentation at the following address: [](http://unicalabs-cs.github.io/Foresee/)
