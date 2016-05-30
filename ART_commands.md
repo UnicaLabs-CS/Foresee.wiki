@@ -1,4 +1,4 @@
-List of the legacy commands for ART
+List of legacy commands for ART
 ===================================
 
 ##Addpersonaldata
