@@ -25,6 +25,7 @@ To build the project run the following commands:
 
 ```./configure.sh # pre-build phase```
 
+and
 
 ```make all # build phase```
 
@@ -34,8 +35,7 @@ The pre-build phase runs a script that generates the makefiles for the actual bu
 
 To run the framework you can just type:
 
-
-```./foresee```
+```./foresee ```
 
 You can have an overview of the allowed arguments by typing:
 
