@@ -17,11 +17,11 @@ Evaluation](http://people.unica.it/ludovicoboratto/files/2014/12/jiis_1.3.pdf)
 when Clustering Users in a Group Recommender System](http://people.unica.it/ludovicoboratto/files/2014/12/iceis2014_camera_ready.pdf)
 
 ## Building
-The project can be built with ease on any *nix system and on the [Windows Linux Subsystem](https://blogs.msdn.microsoft.com/wsl/2016/04/22/windows-subsystem-for-linux-overview/).
-
-To build the project run the following commands:
+The project can be built with ease on any POSIX compliant *nix system (like Linux and MacOSX) and on the [Windows Subsystem for Linux](https://blogs.msdn.microsoft.com/wsl/2016/04/22/windows-subsystem-for-linux-overview/).
 
 *Please, before building have a look at the requirements in the [Readme file](https://github.com/UnicaLabs-CS/Foresee)*
+
+To build the project run the following commands:
 
 ```./configure.sh # pre-build phase```
 
@@ -34,3 +34,4 @@ The pre-build phase runs a script that generates the makefiles for the actual bu
 ## Tests
 
 ## Next steps
+ [Build system](Build-system)
