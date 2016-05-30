@@ -6,6 +6,16 @@ The project aims at reusability and extensibility of the code,
 allowing third parties to add new functionalities, yet offering
 a selected set of builting functionalities of wide use.
 
+## What works and what does not
+
+Currently it's possible to run a complete simulation by running the [PredictionsSimulation](http://unicalabs-cs.github.io/Foresee/). This is not intended as a production ready solution but still it allows to have a good estimate of what's working, what's not and what's the current level of accuracy of the predictions.
+
+You can run it by running the following command:
+
+```./test.sh sim Predictions```
+
+You can understand more about tests and simulations in the [Test] page.
+
 ##Composition
 The main components of the framework are the following:
 
@@ -13,6 +23,7 @@ The main components of the framework are the following:
    - [CommandList](CommandList)
    - [DatasetLoader](DatasetLoader)
    - [Environment](Environment)
+   - [Libraries](Libraries)
 
 
 ![Collaboration Diagram](wiki/Composition.png "Collaboration Diagram")
@@ -33,4 +44,4 @@ If you want to contribute to the project, read the
 [how to contribute](How_to_contribute) page.
 
 ## Documentation
-You can find the documentation at the following address: [http://unicalabs-cs.github.io/Foresee/](http://unicalabs-cs.github.io/Foresee/)
+You can find the full documentation at the following address: [http://unicalabs-cs.github.io/Foresee/](http://unicalabs-cs.github.io/Foresee/)
