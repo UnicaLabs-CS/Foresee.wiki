@@ -1,5 +1,3 @@
-#Foresee
-
 ##Introduction
 This project is a modular machine learning framework, developed
 by the University of Cagliari.
