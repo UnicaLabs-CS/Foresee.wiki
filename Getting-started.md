@@ -1,5 +1,5 @@
 ## Required knowledge
-The following topics are assumed familiar to the developer willing to contribute
+The following topics are assumed familiar to the developer willing to contribute:
  - Java and Object Oriented Programming
  - Basic bash programming on *nix systems
  - Basic make and build systems knowledge
