@@ -14,7 +14,10 @@ To run a unit test run
 
 To add a new unit test, add a new class under the test path following the convention name *ClassName*Test, where *ClassName* is the name of the class you want to test. This naming convention is mandatory. Then compile your code with
 
-``` make classClassNameTest ``` and then run your test with 
+``` make classClassNameTest ``` 
+
+and then run your test with 
+
 ``` ./test.sh ClassName ``` .
 
 **Note:** mind that when running the test the *Test* part of the name is truncated. While this may seem confusing in the beginning, it will become clear when using and updating the framework, as you will just update *ClassName* and then test *ClassName*.
@@ -35,7 +38,10 @@ To run a simulation run
 
 To create your simulation add a new class under the tests path called *SimulationName*Simulation. This naming convention is mandatory. Then compile your code with
 
-``` make classSimulationNameSimulation ``` and then run your test with 
+``` make classSimulationNameSimulation ``` 
+
+and then run your test with 
+
 ``` ./test.sh sim SimulationName ``` .
 
 **Note:** mind that when running the test the *Simulation* part of the name is truncated as it happens in the unit tests.
