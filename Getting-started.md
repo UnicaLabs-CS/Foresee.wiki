@@ -45,11 +45,11 @@ You can also run the framework from the jar bundles.
 
 On *nix:
 
-```./foresee.sh```
+```./foresee.sh ```
 
 On Windows:
 
-```foresee.bat```
+```foresee.bat ```
 
 
 ## Tests
