@@ -9,7 +9,7 @@ a selected set of built-in functionalities of wide use.
 ## What works and what does not
 
 ### Simulation
-Currently it's possible to run a complete simulation by running the [PredictionsSimulation](http://unicalabs-cs.github.io/Foresee/). This is not intended as a production ready solution but still it allows to have a good estimate of what's working, what's not and what's the current level of accuracy of the predictions.
+Currently it's possible to run a complete simulation by running the [PredictionsSimulation](http://unicalabs-cs.github.io/Foresee/it/unica/foresee/tests/PredictionsSimulation.html). This is not intended as a production ready solution but still it allows to have a good estimate of what's working, what's not and what's the current level of accuracy of the predictions.
 
 The simulation includes the following:
 
