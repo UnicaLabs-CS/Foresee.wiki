@@ -1,1 +1,1 @@
-*Coming soon..*
+Currently no command is available except those of the ART framework. 
