@@ -1,6 +1,6 @@
 ##Introduction
 This project is a modular machine learning framework, developed
-by department of Computer Science of the University of Cagliari.
+by the department of Computer Science of the University of Cagliari.
 
 The project aims at reusability and extensibility of the code,
 allowing third parties to add new functionalities, yet offering
